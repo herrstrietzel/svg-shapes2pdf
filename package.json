@@ -1,0 +1,40 @@
+{
+  "name": "svg-shapes2pdf",
+  "version": "0.0.1",
+  "description": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/herrstrietzel/svg-shapes2pdf.git"
+  },
+  "keywords": [],
+  "author": "herrstrietzel",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/herrstrietzel/svg-shapes2pdf/issues"
+  },
+  "homepage": "https://github.com/herrstrietzel/svg-shapes2pdf#readme",
+  "main": "./dist/svg-shapes2pdf.min.js",
+  "module": "./dist/svg-shapes2pdf.esm.js",
+  "browser": "./dist/svg-shapes2pdf.js",
+  "exports": {
+    ".": {
+      "import": "./dist/svg-shapes2pdf.esm.js"
+    },
+    "./dist/svg-shapes2pdf.esm.js": "./dist/svg-shapes2pdf.esm.js",
+    "./dist/svg-shapes2pdf.js": "./dist/svg-shapes2pdf.js",
+    "./dist/svg-shapes2pdf.min.js": "./dist/svg-shapes2pdf.min.js"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "rollup -c",
+    "watch": "rollup -c --watch",
+    "test": "node test.js"
+  },
+  "devDependencies": {
+    "@rollup/plugin-terser": "^0.4.4",
+    "rollup": "^3.29.5"
+  },
+  "dependencies": {
+    "terser": "^5.39.0"
+  }
+}
